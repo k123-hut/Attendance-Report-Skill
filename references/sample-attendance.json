@@ -1,0 +1,63 @@
+{
+  "data": {
+    "invalid_user_ids": ["9999"],
+    "unauthorized_user_ids": [],
+    "user_task_results": [
+      {
+        "day": 20260501,
+        "employee_name": "张三",
+        "user_id": "1001",
+        "records": [
+          {
+            "task_shift_type": 0,
+            "check_in_result": "Normal",
+            "check_in_result_supplement": "None",
+            "check_in_shift_time": "1777597200",
+            "check_out_result": "Normal",
+            "check_out_result_supplement": "None",
+            "check_out_shift_time": "1777629600"
+          }
+        ]
+      },
+      {
+        "day": 20260502,
+        "employee_name": "张三",
+        "user_id": "1001",
+        "records": [
+          {
+            "task_shift_type": 0,
+            "check_in_result": "Late",
+            "check_in_result_supplement": "None",
+            "check_in_shift_time": "1777683600",
+            "check_out_result": "Normal",
+            "check_out_result_supplement": "None",
+            "check_out_shift_time": "1777716000"
+          },
+          {
+            "task_shift_type": 1,
+            "check_in_result": "Normal",
+            "check_in_result_supplement": "None",
+            "check_in_shift_time": "1777716000",
+            "check_out_result": "Normal",
+            "check_out_result_supplement": "None",
+            "check_out_shift_time": "1777719600"
+          }
+        ]
+      },
+      {
+        "day": 20260502,
+        "employee_name": "李四",
+        "user_id": "1002",
+        "records": [
+          {
+            "task_shift_type": 0,
+            "check_in_result": "Lack",
+            "check_in_result_supplement": "None",
+            "check_out_result": "Todo",
+            "check_out_result_supplement": "None"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书月度考勤统计"
+  short_description: "月底汇总员工出勤、打卡、异常、请假调休加班并发群给HR核对"
+  default_prompt: "统计本月员工考勤，生成HR核对版报告并发送到指定飞书群"

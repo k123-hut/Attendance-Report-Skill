@@ -1,0 +1,4 @@
+employee_no,employee_id,employee_name,department,employment_status,payroll_included,default_attendance_group
+1001,,张三,运营部,在职,是,默认考勤组
+1002,,李四,直播部,试用期,是,门店考勤组
+1003,,王五,运营部,离职,否,默认考勤组
