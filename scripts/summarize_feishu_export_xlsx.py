@@ -182,6 +182,7 @@ def parse_report(path: Path) -> tuple[list[dict[str, str]], list[dict[str, str]]
                     "姓名": name,
                     "部门": employee["部门"],
                     "考勤组": employee["考勤组"],
+                    "当月出勤天数": employee["工作日出勤天数"],
                     "日期": day,
                     "核对类型": item_type,
                     "核对原因": reason_text,
@@ -221,7 +222,7 @@ def write_csv(path: Path, rows: list[dict[str, str]], fallback_headers: list[str
 
 def write_grouped_csv(path: Path, items: list[dict[str, str]]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    headers = ["员工", "日期", "核对类型", "原因", "原始结果", "建议动作"]
+    headers = ["员工", "当月出勤天数", "日期", "核对类型", "原因", "原始结果", "建议动作"]
     with path.open("w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(headers)
@@ -233,6 +234,7 @@ def write_grouped_csv(path: Path, items: list[dict[str, str]]) -> None:
             writer.writerow(
                 [
                     item["姓名"],
+                    item.get("当月出勤天数", ""),
                     item["日期"],
                     item["核对类型"],
                     item["核对原因"],

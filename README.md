@@ -36,6 +36,12 @@ The best review file is:
 output\hr-check-items-grouped.csv
 ```
 
+It includes:
+
+```text
+员工, 当月出勤天数, 日期, 核对类型, 原因, 原始结果, 建议动作
+```
+
 ## Feishu Automation
 
 The watcher script can listen to a group for attendance export files and reply with a grouped CSV:

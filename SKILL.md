@@ -43,7 +43,7 @@ python "C:\Users\Administrator\.codex\skills\lark-monthly-attendance-report\scri
 lark-cli im +messages-send `
   --as bot `
   --chat-id "oc_xxx" `
-  --markdown "已整理成表格：按员工分组列出需要核对的日期、原因、原始结果和建议动作。请查看附件 hr-check-items-grouped.csv。"
+  --markdown "已整理成表格：按员工分组列出当月出勤天数、需要核对的日期、原因、原始结果和建议动作。请查看附件 hr-check-items-grouped.csv。"
 
 lark-cli im +messages-send `
   --as bot `
@@ -65,7 +65,7 @@ This produces:
 
 - `hr-check-summary.md`: human-readable list of who to check, date, issue, and suggested action.
 - `hr-check-items.csv`: one row per employee/date issue.
-- `hr-check-items-grouped.csv`: best attachment for Feishu group review; rows are grouped by employee with blank lines between employees.
+- `hr-check-items-grouped.csv`: best attachment for Feishu group review; includes employee, monthly attendance days, review date, issue type, reason, raw result, and suggested action. Rows are grouped by employee with blank lines between employees.
 - `employee-monthly-summary.csv`: compact employee-level summary.
 
 Flag daily cells containing `缺卡`, `尚未打卡`, `迟到`, `早退`, or `旷工` as `考勤异常`. Flag `请假`, `调休假`, `姨妈假`, `加班`, and `休息打卡` as `工资口径需确认`.
